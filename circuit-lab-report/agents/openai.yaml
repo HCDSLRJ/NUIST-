@@ -1,0 +1,4 @@
+interface:
+  display_name: "电路实验报告"
+  short_description: "根据实验课件、工程资料和记录核对要求，制作或修订中文电路实验报告"
+  default_prompt: "使用 $circuit-lab-report，根据我提供的课件和实验素材完成中文 Word 实验报告。"
